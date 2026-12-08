@@ -1,0 +1,147 @@
+DRILLING                                                              :0001:
+SPOT_DRILLING                                                         :0002:
+PECKING                                                               :0003:
+TAPPING                                                               :0004:
+BORING                                                                :0005:
+HIGH_SPEED_PECKING                                                    :0006:
+VARIABLE_PECKING                                                      :0007:
+REVERSE_TAPPING                                                       :0008:
+REAMING                                                               :0009:
+REAMING_DWELL                                                         :0010:
+BORE_DWELL                                                            :0011:
+BACK_BORING                                                           :0012:
+FINE_BORING                                                           :0013:
+MILL_LACE                                                             :0014:
+MILL_POCKET                                                           :0015:
+MILL_PROFILING                                                        :0016:
+MILL_MISC                                                             :0017:
+MILL_UV_CUT                                                           :0018:
+MILL_SLICE_CUT                                                        :0019:
+MILL_ROUGH_CUT                                                        :0020:
+MILL_CURVE_CUT                                                        :0021:
+MILL_TOPO_CUT                                                         :0022:
+MILL_FREEFORM_CUT                                                     :0023:
+MILL_PENCIL_CUT                                                       :0024:
+Post Program Stop                                                     :0025:
+Machine Name                                                          :0026:
+                                                                      :0027:
+Controller Type                                                       :0028:
+                                                                      :0029:
+Z Home                                                                :0030:
+                                                                      :0031:
+Traverse Rate                                                         :0032:
+                                                                      :0033:
+Material                                                              :0034:
+ENTER Material Type                                                   :0035:
+Part Thickness                                                        :0036:
+ENTER Part Thickness                                                  :0037:
+Absolute Incremental                                                  :0038:
+SELECT Absolute Incremental                                           :0039:
+Absolute                                                              :0040:
+Incremental                                                           :0041:
+Dwell                                                                 :0042:
+ENTER Dwell                                                           :0043:
+Shift Amount                                                          :0044:
+ENTER Shift Amount                                                    :0045:
+Auto Angle Pair                                                       :0046:
+SELECT Auto Angle Pair                                                :0047:
+False                                                                 :0048:
+True                                                                  :0049:
+Other Angle Pair                                                      :0050:
+SELECT Other Angle Pair                                               :0051:
+False                                                                 :0052:
+True                                                                  :0053:
+Angle Change Limit                                                    :0054:
+ENTER Angle Change Limit                                              :0055:
+Interpolation Angle Step                                              :0056:
+ENTER Interpolation Angle Step                                        :0057:
+Interpolation For Distanc                                             :0058:
+SELECT Interpolation For Distanc                                      :0059:
+False                                                                 :0060:
+True                                                                  :0061:
+Interpolation Distance                                                :0062:
+ENTER Interpolation Distance                                          :0063:
+Tool Retract Distance                                                 :0064:
+ENTER Tool Retract Distance                                           :0065:
+Pole Angle Tolerance                                                  :0066:
+ENTER Pole Angle Tolerance                                            :0067:
+Auto Pole Handling                                                    :0068:
+SELECT Auto Pole Handling                                             :0069:
+False                                                                 :0070:
+True                                                                  :0071:
+Pole Handling                                                         :0072:
+SELECT Pole Handling                                                  :0073:
+Freeze Angle Around Pole                                              :0074:
+Use Rotation Angle Around                                             :0075:
+Linear Interpolation                                                  :0076:
+Smooth Interpolation                                                  :0077:
+Force Head and Table Rota                                             :0078:
+Interpolation Type                                                    :0079:
+SELECT Interpolation Type                                             :0080:
+By Vector                                                             :0081:
+By Machine Angle                                                      :0082:
+Retract and Rewind                                                    :0083:
+SELECT Retract and Rewind                                             :0084:
+False                                                                 :0085:
+True                                                                  :0086:
+Rewind Angle                                                          :0087:
+ENTER Rewind Angle                                                    :0088:
+Best Rotary Axis Solution                                             :0089:
+SELECT Best Rotary Axis Solution                                      :0090:
+Auto                                                                  :0091:
+4th Axis Rotary Angle                                                 :0092:
+5th Axis Rotary Angle                                                 :0093:
+Best Solution Rotary Angl                                             :0094:
+ENTER Best Solution Rotary Angle                                      :0095:
+Using Machine Limits                                                  :0096:
+SELECT Using Machine Limits                                           :0097:
+False                                                                 :0098:
+True                                                                  :0099:
+Program/Optional Stop                                                 :0100:
+SELECT Program/Optional Stop                                          :0101:
+Program Stop                                                          :0102:
+Optional Stop                                                         :0103:
+Program number                                                        :0104:
+ENTER Program number                                                  :0105:
+5axis Arc Deviation                                                   :0106:
+ENTER 5axis Arc Deviation                                             :0107:
+Work Coordinate 54 - 59                                               :0108:
+ENTER Work Coordinate 54 - 59                                         :0109:
+Sub Work Coordinate 1 - 1                                             :0110:
+ENTER Sub Work Coordinate 1 - 100                                     :0111:
+Fixture Offset                                                        :0112:
+ENTER Fixture Offset                                                  :0113:
+Coolant                                                               :0114:
+SELECT Coolant                                                        :0115:
+Off                                                                   :0116:
+Flood                                                                 :0117:
+Mist                                                                  :0118:
+Through Hole                                                          :0119:
+Compensation                                                          :0120:
+SELECT Compensation                                                   :0121:
+On                                                                    :0122:
+Off                                                                   :0123:
+Left                                                                  :0124:
+Right                                                                 :0125:
+Tool Holder Length                                                    :0126:
+ENTER Tool Holder Length                                              :0127:
+Sign Angle A                                                          :0128:
+SELECT Sign Angle A                                                   :0129:
+A+                                                                    :0130:
+A-                                                                    :0131:
+Rigid Tap On or Off                                                   :0132:
+SELECT Rigid Tap On or Off                                            :0133:
+On                                                                    :0134:
+Off                                                                   :0135:
+|(|MACHINE=                                                           :0136:
+|)                                                                    :0137:
+|(|CONTROLLER=                                                        :0138:
+|)                                                                    :0139:
+|(|PART|NAME=                                                         :0140:
+|)                                                                    :0141:
+|(|PROGRAM|NUMBER=                                                    :0142:
+|)                                                                    :0143:
+|(|MATERIAL=                                                          :0144:
+|)                                                                    :0145:
+|(|THICKNESS=                                                         :0146:
+|)                                                                    :0147:
